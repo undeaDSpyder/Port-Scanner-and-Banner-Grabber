@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-02-06T17:43:00.483038",
+  "statistics": {
+    "total_scans": 1,
+    "total_vulnerabilities": 4,
+    "critical_count": 1,
+    "high_count": 1,
+    "medium_count": 1,
+    "low_count": 1,
+    "average_vulns_per_scan": 4.0,
+    "risk_score": 25.0,
+    "unique_vulnerability_types": 4
+  },
+  "severity_distribution": {
+    "CRITICAL": 1,
+    "HIGH": 1,
+    "MEDIUM": 1,
+    "LOW": 1
+  },
+  "vulnerability_types": {
+    "SQL Injection": 1,
+    "Cross-Site Scripting": 1,
+    "Missing Security Headers": 1,
+    "Weak Password Policy": 1
+  },
+  "scan_count": 1
+}

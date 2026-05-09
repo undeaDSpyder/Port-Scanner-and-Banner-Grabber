@@ -1,0 +1,19 @@
+{
+  "exported_at": "2026-02-06T17:43:00.557088",
+  "total_scans": 1,
+  "scans": [
+    {
+      "scan_id": 1,
+      "target_url": "http://app.com",
+      "scan_timestamp": "2026-02-06 12:13:00",
+      "total_vulnerabilities": 3,
+      "critical_count": 1,
+      "high_count": 2,
+      "medium_count": 0,
+      "low_count": 0,
+      "risk_score": 33.33333333333333,
+      "scan_duration": 35.2,
+      "status": "completed"
+    }
+  ]
+}

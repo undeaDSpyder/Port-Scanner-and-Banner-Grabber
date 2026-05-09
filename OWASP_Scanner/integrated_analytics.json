@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-02-06T17:43:00.556089",
+  "statistics": {
+    "total_scans": 1,
+    "total_vulnerabilities": 3,
+    "critical_count": 1,
+    "high_count": 2,
+    "medium_count": 0,
+    "low_count": 0,
+    "average_vulns_per_scan": 3.0,
+    "risk_score": 33.33333333333333,
+    "unique_vulnerability_types": 3
+  },
+  "severity_distribution": {
+    "CRITICAL": 1,
+    "HIGH": 2,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "vulnerability_types": {
+    "SQL Injection": 1,
+    "XSS Vulnerability": 1,
+    "CSRF Token Missing": 1
+  },
+  "scan_count": 1
+}

@@ -1,0 +1,5 @@
+scan_id,timestamp,url,title,severity,affected_parameter,description
+0,2026-02-06T17:43:00.482036,http://vulnerable-app.com,SQL Injection,CRITICAL,N/A,User input in search parameter
+0,2026-02-06T17:43:00.482036,http://vulnerable-app.com,Cross-Site Scripting,HIGH,N/A,Unescaped output in comments
+0,2026-02-06T17:43:00.482036,http://vulnerable-app.com,Missing Security Headers,MEDIUM,N/A,CSP header missing
+0,2026-02-06T17:43:00.482036,http://vulnerable-app.com,Weak Password Policy,LOW,N/A,Minimum password length not enforced
